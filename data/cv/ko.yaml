@@ -98,7 +98,6 @@ publications:
       venue: "IEEE Access"
       year: "2026"
       type: journal
-      status: "review"
     - title: "ckptGuard: 구조-인지 보호와 스트리밍 복원을 통한 LLM 추론 체크포인트 보안"
       authors: ["Jaeyoung Lee", "Jaehyun Nam"]
       venue: "ACK 2026 (한국정보처리학회 추계학술발표대회)"
